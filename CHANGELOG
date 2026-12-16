@@ -1,3 +1,10 @@
+2.4.27 (2026-12-16)
+===================
+Placeholder
+- limit to first item found with value
+Disable
+- close options list if open and disable triggered PR#215
+
 2.4.26 (2026-06-02)
 ===================
 jQuery 4 support

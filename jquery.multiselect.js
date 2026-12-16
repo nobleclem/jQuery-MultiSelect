@@ -772,6 +772,8 @@
             $(this.element).prop( 'disabled', status );
             $(this.element).siblings('#ms-list-'+ this.listNumber +'.ms-options-wrap').find('button:first-child')
                 .prop( 'disabled', status );
+
+            $(this).trigger('click.ms-hideopts');
         },
 
         /** PRIVATE FUNCTIONS **/
@@ -838,7 +840,7 @@
                 }
 
                 selOpts.push(
-                    select.find('option[value="'+ instance._escapeSelector( selectVals[ key ] ) +'"]').text().trim()
+                    select.find('option[value="'+ instance._escapeSelector( selectVals[ key ] ) +'"]:eq(0)').text().trim()
                 );
 
                 if( selOpts.length >= instance.options.maxPlaceholderOpts ) {
